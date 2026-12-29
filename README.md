@@ -33,7 +33,7 @@ This repository is standalone and excludes any proprietary commercial code, sche
 ## Planned Milestones (9 Months)
 - **M1 (Month 3):** Open hardware files (`KiCad`, Gerbers, BOM, STEP) and firmware v0.1 with frame signing, local buffer, and fail-safe behavior.
 - **M2 (Month 6):** `ChirpStack v4` codecs, signature verifier, deterministic validator, open API, and reproducible container setup.
-- **M3 (Month 8):** 4-6 prototypes in industrial enclosures, bench FAT tests at `SOSEIN`, and a >= 30-day pilot at **[CHOOSE `ESC-NLNET-03`: (a) Smart Energy Gran Vega, with SOSEIN's PV/electrical bench in La Rinconada as backup, OR (b) a partner energy community in Andalusia and SOSEIN's PV/electrical bench in La Rinconada]**.
+- **M3 (Month 8):** 4-6 prototypes in industrial enclosures, bench FAT tests at `SOSEIN`, and a >= 30-day pilot at (a) Smart Energy Gran Vega, with SOSEIN's PV/electrical bench in La Rinconada as backup, OR (b) a partner energy community in Andalusia and SOSEIN's PV/electrical bench in La Rinconada**.
 - **M4 (Month 9):** Reproducible build and self-hosting guides, automated test suite, and anonymized Open Access pilot report.
 
 ## Consortium and Contact
